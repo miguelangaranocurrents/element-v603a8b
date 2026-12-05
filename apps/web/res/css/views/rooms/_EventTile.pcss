@@ -38,12 +38,10 @@ $left-gutter: 64px;
         color: $secondary-content;
     }
 
-    .mx_EventTile_content {
-        &.mx_EditMessageComposer,
-        &.mx_EditWysiwygComposer {
-            /* Make sure the formatting bar is visible */
-            overflow: visible;
-        }
+    .mx_EditMessageComposer,
+    .mx_EditWysiwygComposer {
+        /* Make sure the formatting bar and the autocomplete are visible */
+        overflow: visible;
     }
 
     .mx_EventTile_searchHighlight {
